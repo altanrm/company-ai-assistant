@@ -1,0 +1,11 @@
+Shipping and Delivery. Orbis Market (fictional online shop).
+
+Delivery times: Orders placed in İstanbul before 14:00 on a business day are delivered the next business day. Orders to Ankara, İzmir, Bursa, Kocaeli and Antalya are delivered in 1 to 2 business days. All other cities receive their orders in 2 to 3 business days. Orders are not delivered on Sundays and public holidays.
+
+Shipping fees: Shipping is free for orders of 500 TRY or more. Below 500 TRY the shipping fee is 39.90 TRY. Large items such as furniture and large home appliances have a fixed delivery fee of 249 TRY regardless of order value.
+
+Tracking: Customers receive a tracking link by SMS and e-mail when the package leaves the warehouse. Tracking information can take up to 4 hours to appear after the package is handed to the carrier.
+
+Failed delivery: If the courier cannot reach the customer, the package is kept at the nearest cargo branch for 5 days. After 5 days it is returned to the warehouse and the order is cancelled; the customer receives a full refund, including the shipping fee.
+
+Changing the delivery address: The delivery address can be changed in the app until the package leaves the warehouse. After that, customer support can ask the carrier to redirect the package, which may add one business day.
