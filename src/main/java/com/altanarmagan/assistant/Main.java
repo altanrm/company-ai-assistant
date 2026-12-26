@@ -13,6 +13,16 @@ public class Main {
         search.loadFolder(Path.of("docs"));
         System.out.println("Loaded " + search.size() + " paragraphs from the company documents.");
 
+        String apiKey = System.getenv("ANTHROPIC_API_KEY");
+        String model = System.getenv().getOrDefault("CLAUDE_MODEL", "claude-haiku-5-5");
+        ClaudeClient claude = null;
+        if (apiKey != null && !apiKey.isBlank()) {
+            claude = new ClaudeClient(apiKey, model);
+            System.out.println("Answers come from Claude (" + model + ").");
+        } else {
+            System.out.println("ANTHROPIC_API_KEY is not set, so I will only show the matching paragraphs.");
+        }
+
         Scanner scanner = new Scanner(System.in);
         while (true) {
             System.out.print("\nQuestion (or 'exit'): ");
@@ -33,8 +43,16 @@ public class Main {
                 continue;
             }
 
-            for (Paragraph p : matches) {
-                System.out.println("- " + p.text());
+            if (claude != null) {
+                try {
+                    System.out.println(claude.ask(question, matches));
+                } catch (Exception e) {
+                    System.out.println("Something went wrong with the Claude API: " + e.getMessage());
+                }
+            } else {
+                for (Paragraph p : matches) {
+                    System.out.println("- " + p.text());
+                }
             }
             System.out.println("Sources: " + String.join(", ", sources(matches)));
         }
