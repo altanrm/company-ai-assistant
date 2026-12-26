@@ -65,9 +65,6 @@ src/test/                tests for the search and the API request
 - Questions need to be in English, like the documents.
 - It doesn't remember earlier questions.
 
-## How this was made
-
-This is a personal project. I chose the problem it solves and decided what it should do, based on the areas I want to work in. I built it with help from Claude (Anthropic's AI assistant): we talked through the design and exchanged ideas as the project moved forward, and I got Claude's help with the code and tests wherever I needed it, which in practice was a large part of them. Every change is built and tested automatically on GitHub Actions. If something looks wrong or you have a question, feel free to open an issue.
 
 ## License
 
