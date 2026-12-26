@@ -1,0 +1,22 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: "21"
+          cache: maven
+      - name: Build and test
+        run: |
+          chmod +x mvnw
+          ./mvnw -B package
+      - name: Try a question without an API key
+        run: echo "How long does a refund to a credit card take?" | java -jar target/company-ai-assistant.jar
