@@ -66,6 +66,10 @@ src/test/                tests for the search and the API request
 - It doesn't remember earlier questions.
 
 
+## About this project
+
+This is my personal project. It finds the relevant parts of company documents and uses Claude to answer questions from them. I worked on it together with Claude (Anthropic's AI assistant): I got ideas and support from it throughout the process, including writing the code and the tests. When the project was finished, I tested it both manually and with Claude.
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
